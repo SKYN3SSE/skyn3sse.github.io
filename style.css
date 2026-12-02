@@ -1,0 +1,69 @@
+:root{
+  --bg:#f8f9fb; --ink:#12151c; --muted:#555c6b; --accent:#0f766e; --line:#dde1e7; --band:#eef1f4;
+  --display:'Bricolage Grotesque',system-ui,sans-serif; --sans:'Hanken Grotesk',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--sans)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+.nav{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;
+  padding:1rem clamp(1.25rem,5vw,4rem);background:rgba(248,249,251,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.logo{font:800 1.4rem var(--display);text-decoration:none;letter-spacing:-.01em}
+.nav nav{display:flex;gap:1.75rem}
+.nav nav a{text-decoration:none;font-size:.95rem;color:var(--muted);border-bottom:2px solid transparent;padding:.2rem 0;transition:color .2s,border-color .2s}
+.nav nav a:hover{color:var(--ink);border-color:var(--accent)}
+
+.hero{max-width:72rem;margin:auto;padding:clamp(4.5rem,11vw,9rem) clamp(1.25rem,5vw,4rem) clamp(3.5rem,8vw,6rem)}
+.hello{font-weight:600;color:var(--accent);margin-bottom:1.25rem}
+.hero h1{font:800 clamp(2.6rem,7.5vw,5.6rem)/1 var(--display);letter-spacing:-.03em;max-width:15ch}
+.lead{max-width:34rem;margin:1.75rem 0 2.25rem;font-size:1.2rem;color:var(--muted)}
+.hello,.hero h1,.lead,.hero .btn{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+.hero h1{animation-delay:.08s}.lead{animation-delay:.18s}.hero .btn{animation-delay:.28s}
+@keyframes rise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+
+.btn{display:inline-block;background:var(--ink);color:#fff;border:2px solid var(--ink);padding:.8rem 1.6rem;border-radius:.6rem;
+  font:600 1rem var(--sans);text-decoration:none;transition:background .2s,border-color .2s,color .2s}
+.btn:hover{background:var(--accent);border-color:var(--accent)}
+.btn.outline{background:transparent;color:var(--ink)}
+.btn.outline:hover{background:var(--ink);border-color:var(--ink);color:#fff}
+
+.section{max-width:72rem;margin:auto;padding:5rem clamp(1.25rem,5vw,4rem)}
+.band{max-width:none;background:var(--band)}
+.band>*{max-width:64rem;margin-inline:auto}
+h2{font:800 clamp(2rem,4.5vw,3rem)/1.05 var(--display);letter-spacing:-.02em;margin-bottom:1rem}
+h3{font:700 1.35rem/1.2 var(--display);margin-bottom:.5rem}
+.intro{color:var(--muted);max-width:38rem;margin-bottom:2.5rem}
+
+.project{display:grid;grid-template-columns:1.25fr 1fr;gap:3rem;align-items:center;padding:2.5rem 0;border-top:1px solid var(--line)}
+.project:nth-of-type(even) .shot{order:2}
+.shot{position:relative;aspect-ratio:16/10;background:var(--band);border:1px solid var(--line);border-radius:.8rem;overflow:hidden}
+.shot img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.shot.no-img::after{content:"Capture à ajouter";position:absolute;inset:0;display:grid;place-items:center;color:var(--muted);font-size:.9rem}
+.project p{color:var(--muted)}
+.project .meta{margin:.75rem 0 1.5rem;font-size:.9rem;font-weight:500;color:var(--accent)}
+
+.offers{display:grid;grid-template-columns:repeat(3,1fr);gap:3rem}
+.price{font:700 1.2rem var(--display);color:var(--accent);margin-bottom:.75rem}
+.offers p:last-child{color:var(--muted)}
+
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;counter-reset:s}
+.steps li{counter-increment:s;border-top:3px solid var(--ink);padding-top:1rem}
+.steps li::before{content:counter(s);display:block;font:800 1.1rem var(--display);color:var(--accent);margin-bottom:.4rem}
+.steps p{color:var(--muted);font-size:.98rem}
+
+footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;padding:2rem clamp(1.25rem,5vw,4rem);color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+
+@media (max-width:760px){
+  .nav nav{gap:1rem;font-size:.9rem}
+  .project,.offers,.steps{grid-template-columns:1fr}
+  .project{gap:1.5rem}
+  .project:nth-of-type(even) .shot{order:0}
+  .steps{gap:1.5rem}
+  .section{padding:3.5rem 1.25rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}

@@ -1,0 +1,5 @@
+Captures d'ecran a ajouter dans ce dossier :
+restaurant.jpg  (capture du haut du site restaurant)
+coach.jpg       (capture du haut du site coach)
+Format paysage, environ 1200 x 750 px, moins de 200 Ko. Noms exacts, en minuscules.
+Compressez-les avec squoosh.app.
