@@ -3,9 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<!-- À MODIFIER : remplacez "Skyn" par votre nom ou nom d'activité (ici, dans le titre, puis plus bas) -->
-<title>Skyn – Création de sites web pour commerces et artisans</title>
-<meta name="description" content="Création de sites vitrines et boutiques en ligne pour commerces locaux : design soigné, adapté au mobile, sécurisé. Projets de démonstration et tarifs.">
+<title>Roan – Création de sites web pour commerces et artisans</title>
+<meta name="description" content="Roan, étudiant en BTS CIEL, crée des sites vitrines clairs, rapides et sécurisés pour les commerces et artisans de Brumath et alentours. Réalisations, compétences, tarifs.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
@@ -14,92 +13,126 @@
 <body>
 
 <header class="nav">
-  <a href="#accueil" class="logo">Skyn</a><!-- À MODIFIER : votre nom -->
+  <a href="#accueil" class="logo">Roan</a>
   <nav aria-label="Navigation principale">
     <a href="#realisations">Réalisations</a>
+    <a href="#competences">Compétences</a>
     <a href="#offres">Offres</a>
-    <a href="#methode">Méthode</a>
     <a href="#contact">Contact</a>
   </nav>
 </header>
 
 <main>
   <section id="accueil" class="hero">
-    <p class="hello">Création de sites web</p>
-    <h1>Un site clair, rapide et sécurisé pour votre commerce.</h1>
-    <!-- À MODIFIER : votre phrase de présentation -->
-    <p class="lead">Étudiant en BTS CIEL, je crée des sites vitrines et des boutiques en ligne pour les commerces et artisans de ma région.</p>
-    <a class="btn" href="#contact">Demander un devis gratuit</a>
+    <p class="hello">Création de sites web · Brumath et alentours</p>
+    <h1>Des sites clairs, rapides et sécurisés pour les commerces locaux.</h1>
+    <p class="lead">Je suis Roan, étudiant en BTS CIEL (Cybersécurité, Informatique et réseaux, Électronique). Je crée des sites vitrines pour les commerces et artisans de ma région.</p>
+    <div class="actions">
+      <a class="btn" href="#contact">Demander un devis gratuit</a>
+      <a class="btn outline" href="#realisations">Voir mes réalisations</a>
+    </div>
   </section>
 
   <section id="realisations" class="section">
     <h2>Réalisations</h2>
-    <p class="intro">Deux projets de démonstration, pour montrer ce que je sais faire dans deux univers très différents.</p>
+    <p class="intro">Deux projets de démonstration, dans deux univers très différents, pour montrer ce que je peux créer pour vous.</p>
 
-    <article class="project">
-      <figure class="shot"><img src="images/restaurant.jpg" alt="Capture du site de démonstration d'un restaurant" loading="lazy" width="1200" height="750"></figure>
+    <article class="project reveal">
+      <figure class="shot"><img src="images/restaurant.jpg" alt="Capture du site de démonstration d’un restaurant" loading="lazy" width="1200" height="750"></figure>
       <div>
         <h3>Sauge, restaurant</h3>
         <p>Un site sobre et épuré : carte à onglets, galerie de plats qui se dévoile au défilement, formulaire de réservation.</p>
+        <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Adapté au mobile</li></ul>
         <p class="meta">Site de démonstration</p>
         <a class="btn outline" href="https://skyn3sse.github.io/site-demo-restaurant/" target="_blank" rel="noopener">Voir le site</a>
       </div>
     </article>
 
-    <article class="project">
-      <figure class="shot"><img src="images/coach.jpg" alt="Capture du site de démonstration d'un coach sportif" loading="lazy" width="1200" height="750"></figure>
+    <article class="project reveal">
+      <figure class="shot"><img src="images/coach.jpg" alt="Capture du site de démonstration d’un coach sportif" loading="lazy" width="1200" height="750"></figure>
       <div>
         <h3>Cadence, coach sportif</h3>
         <p>Un style énergique : programmes à onglets, séance animée, tarifs en trois formules, questions fréquentes.</p>
+        <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Adapté au mobile</li></ul>
         <p class="meta">Site de démonstration</p>
         <a class="btn outline" href="https://skyn3sse.github.io/site-demo-coach/" target="_blank" rel="noopener">Voir le site</a>
       </div>
     </article>
   </section>
 
-  <section id="offres" class="section band">
+  <section id="competences" class="section band">
+    <h2>Compétences</h2>
+    <p class="intro">Ce que j’apprends en BTS CIEL, et ce que j’en fais pour vos sites.</p>
+    <div class="skills">
+      <div class="reveal">
+        <h3>Développement web</h3>
+        <ul>
+          <li>HTML, CSS et JavaScript</li>
+          <li>Sites adaptés au téléphone</li>
+          <li>Animations légères, qui ne ralentissent pas la page</li>
+        </ul>
+      </div>
+      <div class="reveal">
+        <h3>Mise en ligne et sécurité</h3>
+        <ul>
+          <li>Hébergement, nom de domaine et HTTPS</li>
+          <li>GitHub : sauvegarde et historique du site</li>
+          <li>Bonnes pratiques d’accès : mots de passe, double authentification</li>
+        </ul>
+      </div>
+      <div class="reveal">
+        <h3>En cours d’apprentissage</h3>
+        <ul>
+          <li>WordPress et Elementor</li>
+          <li>Référencement local (fiche Google)</li>
+          <li>Formulaires et réservation en ligne</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">Je m’aide d’outils modernes, dont l’IA, pour concevoir plus vite. Je relis, teste et mets en ligne chaque site moi-même.</p>
+  </section>
+
+  <section id="offres" class="section">
     <h2>Offres</h2>
-    <!-- À MODIFIER : ajustez les prix selon vos choix -->
     <div class="offers">
-      <div>
+      <div class="reveal">
         <h3>Site vitrine</h3>
         <p class="price">à partir de 300 €</p>
         <p>3 à 5 pages, adapté au mobile, formulaire de contact, mise en ligne avec nom de domaine et HTTPS.</p>
       </div>
-      <div>
+      <div class="reveal">
         <h3>Boutique en ligne</h3>
         <p class="price">à partir de 800 €</p>
         <p>Catalogue produits et paiement sécurisé par un prestataire reconnu, pour vendre en ligne.</p>
       </div>
-      <div>
+      <div class="reveal">
         <h3>Maintenance</h3>
         <p class="price">à partir de 30 € par mois</p>
         <p>Mises à jour, sauvegardes, surveillance et sécurité. Vous ne vous occupez de rien.</p>
       </div>
     </div>
+    <p class="note">Devis gratuit et sans engagement. Le nom de domaine et l’hébergement sont facturés en plus, au prix coûtant.</p>
   </section>
 
-  <section id="methode" class="section">
+  <section id="methode" class="section band">
     <h2>Comment ça se passe</h2>
     <ol class="steps">
-      <li><h3>On échange</h3><p>Vous me parlez de votre activité, de vos clients et de ce que vous attendez du site.</p></li>
-      <li><h3>Je propose une maquette</h3><p>Vous voyez le résultat avant de vous engager, et on ajuste ensemble.</p></li>
-      <li><h3>Je mets en ligne</h3><p>Nom de domaine, sécurité HTTPS, test sur mobile : tout est prêt.</p></li>
-      <li><h3>Je reste disponible</h3><p>Corrections, mises à jour, évolutions : vous savez à qui vous adresser.</p></li>
+      <li class="reveal"><h3>On échange</h3><p>Vous me parlez de votre activité, de vos clients et de ce que vous attendez du site.</p></li>
+      <li class="reveal"><h3>Je propose une maquette</h3><p>Vous voyez le résultat avant de vous engager, et on ajuste ensemble.</p></li>
+      <li class="reveal"><h3>Je mets en ligne</h3><p>Nom de domaine, sécurité HTTPS, test sur mobile : tout est prêt.</p></li>
+      <li class="reveal"><h3>Je reste disponible</h3><p>Corrections, mises à jour, évolutions : vous savez à qui vous adresser.</p></li>
     </ol>
   </section>
 
-  <section id="contact" class="section band">
+  <section id="contact" class="section contact">
     <h2>Parlons de votre projet</h2>
-    <p class="intro">Devis gratuit, réponse sous 48 heures.</p>
-    <!-- À MODIFIER : votre adresse e-mail (à deux endroits) -->
-    <a class="btn" href="mailto:contact@exemple.fr?subject=Demande%20de%20devis">contact@exemple.fr</a>
+    <p class="intro">Devis gratuit. Je réponds sous 48 heures.</p>
+    <a class="btn" href="mailto:roanknz01@gmail.com?subject=Demande%20de%20devis">roanknz01@gmail.com</a>
   </section>
 </main>
 
 <footer>
-  <p>© 2026 Skyn</p><!-- À MODIFIER : votre nom -->
-  <p><a href="#">Mentions légales</a></p>
+  <p>© 2026 Roan · Création de sites web, Brumath et alentours</p>
 </footer>
 
 <script src="script.js"></script>
