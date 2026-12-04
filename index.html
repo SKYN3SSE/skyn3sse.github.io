@@ -24,43 +24,59 @@
 
 <main>
   <section id="accueil" class="hero">
-    <p class="hello">Création de sites web · Brumath et alentours</p>
-    <h1>Des sites clairs, rapides et sécurisés pour les commerces locaux.</h1>
-    <p class="lead">Je suis Roan, étudiant en BTS CIEL (Cybersécurité, Informatique et réseaux, Électronique). Je crée des sites vitrines pour les commerces et artisans de ma région.</p>
-    <div class="actions">
-      <a class="btn" href="#contact">Demander un devis gratuit</a>
-      <a class="btn outline" href="#realisations">Voir mes réalisations</a>
+    <div class="hero-in">
+      <div>
+        <p class="hello">Création de sites web · Brumath et alentours</p>
+        <h1>Des sites clairs, rapides et sécurisés pour les commerces locaux.</h1>
+        <p class="lead">Je suis Roan, étudiant en BTS CIEL (Cybersécurité, Informatique et réseaux, Électronique). Je crée des sites vitrines pour les commerces et artisans de ma région.</p>
+        <div class="actions">
+          <a class="btn" href="#contact">Demander un devis gratuit</a>
+          <a class="btn outline" href="#realisations">Voir mes réalisations</a>
+        </div>
+      </div>
+      <div class="mock" aria-hidden="true">
+        <div class="mbar"><i></i><i></i><i></i></div>
+        <div class="mbody">
+          <span class="l w60"></span><span class="l w90"></span><span class="l w40"></span>
+          <span class="blk"></span>
+          <div class="mrow"><span></span><span></span><span></span></div>
+        </div>
+      </div>
     </div>
   </section>
 
   <section id="realisations" class="section">
     <h2>Réalisations</h2>
-    <p class="intro">Deux projets de démonstration, dans deux univers très différents, pour montrer ce que je peux créer pour vous.</p>
+    <p class="intro">Deux projets de démonstration dans deux univers très différents. Cliquez sur un aperçu pour ouvrir le site en entier.</p>
 
-    <article class="project reveal">
-      <figure class="shot"><img src="images/restaurant.jpg" alt="Capture du site de démonstration d’un restaurant" loading="lazy" width="1200" height="750"></figure>
+    <article class="project reveal" style="--tint:#e3e9df">
+      <a class="preview" href="https://skyn3sse.github.io/site-demo-restaurant/" target="_blank" rel="noopener" aria-label="Ouvrir le site de démonstration Sauge">
+        <div class="chrome"><i></i><i></i><i></i><span>Site de démonstration</span></div>
+        <div class="viewport"><iframe src="https://skyn3sse.github.io/site-demo-restaurant/" title="Aperçu du site Sauge" loading="lazy" tabindex="-1"></iframe></div>
+      </a>
       <div>
         <h3>Sauge, restaurant</h3>
         <p>Un site sobre et épuré : carte à onglets, galerie de plats qui se dévoile au défilement, formulaire de réservation.</p>
         <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Adapté au mobile</li></ul>
-        <p class="meta">Site de démonstration</p>
         <a class="btn outline" href="https://skyn3sse.github.io/site-demo-restaurant/" target="_blank" rel="noopener">Voir le site</a>
       </div>
     </article>
 
-    <article class="project reveal">
-      <figure class="shot"><img src="images/coach.jpg" alt="Capture du site de démonstration d’un coach sportif" loading="lazy" width="1200" height="750"></figure>
+    <article class="project reveal" style="--tint:#e2e6ff">
+      <a class="preview" href="https://skyn3sse.github.io/site-demo-coach/" target="_blank" rel="noopener" aria-label="Ouvrir le site de démonstration Cadence">
+        <div class="chrome"><i></i><i></i><i></i><span>Site de démonstration</span></div>
+        <div class="viewport"><iframe src="https://skyn3sse.github.io/site-demo-coach/" title="Aperçu du site Cadence" loading="lazy" tabindex="-1"></iframe></div>
+      </a>
       <div>
         <h3>Cadence, coach sportif</h3>
         <p>Un style énergique : programmes à onglets, séance animée, tarifs en trois formules, questions fréquentes.</p>
         <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Adapté au mobile</li></ul>
-        <p class="meta">Site de démonstration</p>
         <a class="btn outline" href="https://skyn3sse.github.io/site-demo-coach/" target="_blank" rel="noopener">Voir le site</a>
       </div>
     </article>
   </section>
 
-  <section id="competences" class="section band">
+  <section id="competences" class="section band dark">
     <h2>Compétences</h2>
     <p class="intro">Ce que j’apprends en BTS CIEL, et ce que j’en fais pour vos sites.</p>
     <div class="skills">
@@ -95,17 +111,17 @@
   <section id="offres" class="section">
     <h2>Offres</h2>
     <div class="offers">
-      <div class="reveal">
+      <div class="offer reveal">
         <h3>Site vitrine</h3>
         <p class="price">à partir de 300 €</p>
         <p>3 à 5 pages, adapté au mobile, formulaire de contact, mise en ligne avec nom de domaine et HTTPS.</p>
       </div>
-      <div class="reveal">
+      <div class="offer reveal">
         <h3>Boutique en ligne</h3>
         <p class="price">à partir de 800 €</p>
         <p>Catalogue produits et paiement sécurisé par un prestataire reconnu, pour vendre en ligne.</p>
       </div>
-      <div class="reveal">
+      <div class="offer reveal">
         <h3>Maintenance</h3>
         <p class="price">à partir de 30 € par mois</p>
         <p>Mises à jour, sauvegardes, surveillance et sécurité. Vous ne vous occupez de rien.</p>
@@ -124,7 +140,7 @@
     </ol>
   </section>
 
-  <section id="contact" class="section contact">
+  <section id="contact" class="section band teal">
     <h2>Parlons de votre projet</h2>
     <p class="intro">Devis gratuit. Je réponds sous 48 heures.</p>
     <a class="btn" href="mailto:roanknz01@gmail.com?subject=Demande%20de%20devis">roanknz01@gmail.com</a>

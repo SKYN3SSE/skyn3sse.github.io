@@ -1,12 +1,15 @@
 document.documentElement.classList.add('js');
 
-// Cadre de remplacement si une capture d'écran est absente
-document.querySelectorAll('.shot').forEach(shot => {
-  const img = shot.querySelector('img');
-  const missing = () => shot.classList.add('no-img');
-  img.addEventListener('error', missing);
-  if (img.complete && img.naturalWidth === 0 && img.currentSrc) missing();
-});
+// Aperçus en direct : on réduit la page à la taille du cadre
+const viewports = document.querySelectorAll('.viewport');
+function fit() {
+  viewports.forEach(vp => {
+    const frame = vp.querySelector('iframe');
+    frame.style.transform = `scale(${vp.clientWidth / 1280})`;
+  });
+}
+fit();
+window.addEventListener('resize', fit);
 
 // Apparition douce des blocs au défilement
 const io = new IntersectionObserver(entries => {
